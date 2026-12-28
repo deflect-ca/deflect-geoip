@@ -1,0 +1,27 @@
+{
+  "name": "deflect-geoip",
+  "version": "2026-12-28",
+  "generated_at": "2026-12-28T11:42:47.352557341Z",
+  "sources": [
+    "afrinic-delegated",
+    "apnic-delegated",
+    "arin-delegated",
+    "lacnic-delegated",
+    "ripe-delegated",
+    "iptoasn"
+  ],
+  "artifacts": [
+    {
+      "type": "countrydb.csv.gz",
+      "path": "releases/2026-12-28/countrydb.csv.gz",
+      "sha256": "5d864463a7a942291c774ae31027dd1e10523dac549319be9e4ae6449c1e9676",
+      "bytes": 1160909
+    },
+    {
+      "type": "asndb.csv.gz",
+      "path": "releases/2026-12-28/asndb.csv.gz",
+      "sha256": "e97b9f458538dd7f8e3b758294e37c7fa70356eac42c282407558827adc37d6e",
+      "bytes": 9816598
+    }
+  ]
+}
